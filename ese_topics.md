@@ -1,4 +1,4 @@
-# Topics Covered in Calculus and Analytical Geometry
+# Final Exam Topics in Calculus and Analytical Geometry (MATH-101)
 
 ## Chapter 12
 
@@ -23,11 +23,13 @@
 ### 3.4 The Chain Rule
 ### 3.5 Implicit Differentiation
 ### 3.6 Derivatives of Logarithmic and Inverse Trigonometric Functions
+### 3.11 Hyperbolic Functions
 
 ## Chapter 4
 
 ### 4.1 Maximum and Minimum Values
 ### 4.2 The Mean Value Theorem
+### 4.4 Indeterminate Forms and l'Hospital Rule
 
 ## Chapter 5
 
@@ -36,4 +38,13 @@
 ### 5.3 The Fundamental Theorem of Calculus
 ### 5.4 Indefinite Integrals and the Net Change Theorem
 ### 5.5 The Substitution Rule
+
+## Chapter 6
+
+### 6.1 Area Between Curves
+### 6.2 Volumes
+
+# Chapter 11
+
+### 11.10 Taylor and Maclaurin Series (Notes)
 
